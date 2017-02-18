@@ -35,6 +35,7 @@
 웹 UI 컨트롤러나 HTTP 기반의 원격 서비스 등의  HTTP 요청에 대한 핸들러/컨트롤을 위한 중앙 디스패처. 요청을 처리하기 위해 등록 된 핸들러로 요청을 보내고 편리한 맵핑과 예외 처리 기능을 제공.
 
 이 서블릿은 매우 유연하다. 적절한 어댑터 클래스만 구현 된다면 어떠한 작업흐름(workflow) 에도 사용할 수 있다. DispatcherServlet은 다른 request-driven web MVC 프레임워크와 구별 되는 다음과 같은 기능들을 제공한다.
+> 요청기반 MVC와 컴포넌트 MVC의 차이는 뭘까?
 
 - 자바빈즈 설정 매커니즘을 기반으로 한다.
 - 전처리기나 애플리케이션의 일부로써 요청(request)을 핸들러객체로 라우팅 하기 위해 어떠한 `HandlerMapping` 구현체라도 사용할 수 있다. 기본 값은 `BeanNameUrlHandlerMapping` 과 `DefaultAnnotationHandlerMapping` 이다. 핸들러맵핑 객체는 서블릿의 애플리케이션컨텍스트에서 빈으로 정의될 수 있으며 `HandlerMapping` 인터페이스를 구현하여 재정의할 수 도 있다. 또한 어떠한 빈 이름도 가질 수 있다 (이는 타입으로 테스트 된다).
