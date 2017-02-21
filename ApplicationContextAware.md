@@ -1,0 +1,3 @@
+- `org.springframework.context.ApplicationContextAware`  Interface
+
+객체가 실행되는 애플리케이션컨텍스트에 대해 통지 받기를 원하는 객체가 구현할 인터페이스. 이 인터페이스를 구현하면 객체가 협업을 위한 빈(Bean)에 접근해야 할 때를 알 수 있다(?). `getResource` 를 호출하거나 이벤트를 게시, MessageSource 에 접근행 하는 경우와 같이 객체가 파일 리소스에 접근해야 하는 경우에도 이 인터페이스를 구현할 수 있다. 하지만 특정 상황 에서는 `ResourceLoaderAware`, `ApplicationEventPublisherAware`, `MessageSourceAware`  와 같은 보다 구체적인 인터페이스를 구현하는 것이 바람직하다. 파일 자원 의존성은 Resource 타입의 빈 프로퍼티로 노출 될 수 있고 빈 팩토리에 의해 자동 형변환과 문자열(Strings)로 채워질 수 있다.
